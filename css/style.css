@@ -1193,7 +1193,7 @@ a:focus {
 }
 
 .contact .container-fluid {
-    background: url(../Shirt\ -\ Copy.jpg) left center  no-repeat;
+
     background-size: contain;
 
 }
@@ -1473,3 +1473,4 @@ a:focus {
         padding: 0 5px;
     }
 }
+
